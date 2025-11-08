@@ -22,7 +22,7 @@
 
 ## Build Environment
 - System: Windows 10
-- Python: 3.12.8
+- Python: 3.13.7
 - PyInstaller: Latest version
 - Target: Single executable file
 
