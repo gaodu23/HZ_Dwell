@@ -56,15 +56,15 @@
 ### 🚀 快速开始
 
 #### 方法一：下载可执行文件 (推荐)
-1. 从 [Releases](../../releases) 下载最新版本的 `HZ_Dwell.exe`
-2. 双击运行即可开始使用
+1. 从 [Releases](../../releases) 下载最新版本 `HZ_Dwell_v0.12.0_Windows.exe`
+2. 双击运行即可开始使用 (无需安装)
 3. 首次运行会显示中文界面，可在设置中切换为英文
 
 #### 方法二：从源码运行
 ```bash
 # 克隆项目
-git clone https://github.com/your-username/Dwellpy-0.11.0.git
-cd Dwellpy-0.11.0
+git clone https://github.com/your-username/HZ_Dwell.git
+cd HZ_Dwell
 
 # 安装依赖
 pip install -r dwellpy/requirements.txt
@@ -117,6 +117,15 @@ python utils/build_executable.py
 
 编译完成后，可执行文件位于 `dist/HZ_Dwell.exe`
 
+### 📦 最新发布版本
+
+**当前版本**: v0.12.0  
+**发布日期**: 2025年11月8日  
+**文件大小**: 37.3 MB (Windows单文件版)  
+**构建环境**: Windows 10, Python 3.12.8  
+
+**下载地址**: [GitHub Releases](../../releases/latest)
+
 ### 🌐 支持的语言
 
 | 语言 | 状态 | 代码 |
@@ -128,7 +137,7 @@ python utils/build_executable.py
 
 ### 📝 更新日志
 
-#### v0.11.0 (2025年11月) - 重大功能更新
+#### v0.12.0 (2025年11月) - 重大功能更新
 - 🌍 **新增**: 完整的中英文双语界面支持
   - 所有界面元素支持中文简体/英文切换
   - 智能语言切换系统，重启后生效
@@ -205,15 +214,15 @@ Hebei Hongzhao Aviation Technology Co., Ltd.
 ### 🚀 Quick Start
 
 #### Method 1: Download Executable (Recommended)
-1. Download the latest `HZ_Dwell.exe` from [Releases](../../releases)
-2. Double-click to run
+1. Download the latest `HZ_Dwell_v0.12.0_Windows.exe` from [Releases](../../releases)
+2. Double-click to run (no installation required)
 3. First run displays Chinese interface, switch to English in settings
 
 #### Method 2: Run from Source
 ```bash
 # Clone the project
-git clone https://github.com/your-username/Dwellpy-0.11.0.git
-cd Dwellpy-0.11.0
+git clone https://github.com/your-username/HZ_Dwell.git
+cd HZ_Dwell
 
 # Install dependencies
 pip install -r dwellpy/requirements.txt
@@ -266,6 +275,15 @@ python utils/build_executable.py
 
 After compilation, the executable is located at `dist/HZ_Dwell.exe`
 
+### 📦 Latest Release
+
+**Current Version**: v0.12.0  
+**Release Date**: November 8, 2025  
+**File Size**: 37.3 MB (Windows single-file)  
+**Build Environment**: Windows 10, Python 3.12.8  
+
+**Download**: [GitHub Releases](../../releases/latest)
+
 ### 🌐 Supported Languages
 
 | Language | Status | Code |
@@ -277,12 +295,27 @@ After compilation, the executable is located at `dist/HZ_Dwell.exe`
 
 ### 📝 Changelog
 
-#### v0.11.0 (November 2025)
+#### v0.12.0 (November 2025) - Major Feature Update
 - 🌍 **New**: Complete Chinese/English bilingual interface support
-- 📋 **New**: Copy and paste function buttons
-- 🎨 **Improved**: Unified dark theme design
-- 🔧 **Improved**: Refactored settings interface and dialogs
-- 🐛 **Fixed**: Multiple stability and user experience improvements
+  - All UI elements support switching between Simplified Chinese and English
+  - Smart language switching system, takes effect after restart
+  - 80+ interface texts with complete localization
+- 📋 **New**: Enhanced clipboard functions
+  - Copy button: Quickly copy selected content
+  - Paste button: One-click paste clipboard content
+  - Visual operation feedback system
+- 🎨 **Improved**: Modern interface design
+  - Unified dark theme color scheme
+  - Optimized dialog layouts and text alignment
+  - Enhanced visual feedback effects
+- 🔧 **Improved**: Refactored core systems
+  - Modular translation system architecture
+  - Improved settings persistence mechanism
+  - Optimized error handling and user experience
+- 🐛 **Fixed**: Stability and compatibility
+  - Fixed multiple interface display issues
+  - Improved cross-platform compatibility
+  - Optimized memory usage and performance
 
 ### 🤝 Contributing
 
